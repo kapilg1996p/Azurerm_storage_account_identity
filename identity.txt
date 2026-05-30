@@ -1,0 +1,13 @@
+Identity is an azure feature that allow on azre eesource to authenticate to other resource
+services without storing usernames, passwords, connecting string, secrate.
+
+Managed identity is 2 type 
+1- SystemAssigned
+2- User Assigned Identity
+
+1- SystemAssigned- this is created automatcly with resource and delete autom,aticly with resource
+when user delet their resource, and this support only one resource.
+
+2- User Assigned Identity- for this we need to crate this by code sepreatly as the same resource
+creation process. user can use this with multiple resource and this will not delete with the
+resource, this indipendent .
